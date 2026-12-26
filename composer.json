@@ -1,0 +1,10 @@
+{
+    "name": "clauxel/mirofish-stance-flows",
+    "description": "Compare agent stances across simulation rounds and separate changes of opinion from membership changes.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://mirofish.work/",
+    "keywords": ["simulation", "transition-matrix", "multi-agent", "mirofish"],
+    "require": {"php": "^8.1"},
+    "autoload": {"psr-4": {"MiroFish\\StanceFlows\\": "src/"}}
+}
